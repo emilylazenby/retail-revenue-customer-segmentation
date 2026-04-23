@@ -1,7 +1,7 @@
 # Retail Revenue & Customer Segmentation Analysis
-
+> This project demonstrates end-to-end data analysis, including data cleaning, feature engineering, exploratory analysis, and business recommendation development.
 ## Overview
-This project analyzes retail transaction data to identify key revenue drivers, customer segments, and purchasing trends. The goal is to translate raw data into actionable business insights that could support decision-making in a retail environment.
+This project analyzes retail transaction data to identify key revenue drivers, customer purchasing patterns, and seasonal trends. The analysis focuses on translating raw transactional data into actionable business insights that can inform marketing strategy, customer targeting, and revenue optimization.
 
 ## Objectives
 - Identify top-performing product categories
@@ -49,8 +49,3 @@ Synthetic retail dataset including:
 - data/ → raw dataset  
 - notebooks/ → analysis code  
 - visuals/ → charts and outputs
-
-## Next Steps
-- Complete exploratory data analysis
-- Build Power BI dashboard
-- Finalize business insights and recommendations
