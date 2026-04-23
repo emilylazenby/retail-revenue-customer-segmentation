@@ -11,7 +11,6 @@ This project analyzes retail transaction data to identify key revenue drivers, c
 
 ## Tools Used
 - Python (Pandas, Matplotlib)
-- Power BI (for dashboard visualization)
 
 ## Dataset
 Synthetic retail dataset including:
