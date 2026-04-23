@@ -20,7 +20,7 @@ Synthetic retail dataset including:
 - Product categories
 - Pricing and revenue
 
-## Key Insights (to be updated)
+## Key Insights 
 ### Revenue by Product Category
 ![Revenue by Category](visuals/revenue_by_category.png)
 
