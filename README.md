@@ -21,7 +21,29 @@ Synthetic retail dataset including:
 - Pricing and revenue
 
 ## Key Insights (to be updated)
-- Analysis in progress
+### Revenue by Product Category
+![Revenue by Category](visuals/revenue_by_category.png)
+
+- Electronics and Clothing are the top revenue-generating categories  
+- Beauty generates slightly lower but still significant revenue  
+
+---
+
+### Revenue by Category and Gender
+![Revenue by Gender](visuals/revenue_by_category_gender.png)
+
+- Female customers drive higher revenue in Clothing and Beauty  
+- Male customers contribute more to Electronics sales  
+- Customer purchasing behavior varies meaningfully across product categories  
+
+---
+
+### Monthly Revenue Trends
+![Monthly Revenue](visuals/monthly_revenue.png)
+
+- Revenue peaks in February, October, and December  
+- March shows a noticeable dip, indicating potential opportunity for targeted promotions  
+- Seasonal patterns suggest opportunities for strategic campaign timing  
 
 ## Project Structure
 - data/ → raw dataset  
