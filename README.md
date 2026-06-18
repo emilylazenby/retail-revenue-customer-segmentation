@@ -13,11 +13,7 @@ This project analyzes retail transaction data to identify key revenue drivers, c
 - Python (Pandas, Matplotlib)
 
 ## Dataset
-Synthetic retail dataset including:
-- Transaction data
-- Customer demographics (age, gender)
-- Product categories
-- Pricing and revenue
+Sourced from a synthetic retail dataset on Kaggle. Includes transaction data, customer demographics, product categories, and pricing.
 
 ## Key Insights 
 ### Revenue by Product Category
